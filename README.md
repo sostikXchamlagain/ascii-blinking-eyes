@@ -31,8 +31,41 @@ ascii-blinking-eyes/
 
 ## Installation
 
+### Prerequisites
+
+Before installing, make sure you have:
+
+- Python 3.9 or newer
+- Git
+- pip
+
+### Clone the Repository
 
 ```bash
+git clone https://github.com/sostikXchamlagain/ascii-blinking-eyes.git
+cd ascii-blinking-eyes
+```
+
+### Create a Virtual Environment
+
+**Windows (PowerShell):**
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+```
+
+**Linux / macOS:**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+###  Install Dependencies
+
+```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
@@ -67,4 +100,4 @@ To add background music, place an MP3 file named `music.mp3` inside the same `as
 - **OpenCV** — Video processing.
 - **NumPy** — Image and numerical processing.
 
-##Enjoy
+Enjoy
