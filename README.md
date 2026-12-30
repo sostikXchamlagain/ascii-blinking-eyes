@@ -1,6 +1,6 @@
 # ASCII Blinking Eyes
 
-A monochrome ASCII art animation built with Python, Pygame, and OpenCV.
+A monochrome ASCII art animation built with Python, Pygame CE, and OpenCV.
 
 The application converts a blinking-eyes video into animated ASCII characters using the symbol ramp ` .:-=+*#%@`. It also features a particle animation that assembles the ASCII image on screen.
 
@@ -39,6 +39,8 @@ Before installing, make sure you have:
 - Git
 - pip
 
+**Tested environment:** Ubuntu 24.04 through WSL2 with Python 3.12.3.
+
 ### Clone the Repository
 
 ```bash
@@ -62,18 +64,28 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-###  Install Dependencies
+### Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
+
+### Python 3.14 Compatibility Note
+
+This project uses **Pygame CE (`pygame-ce`)**, a community-maintained alternative to the original Pygame package.
+
+Pygame CE provides the same `import pygame` interface and offers prebuilt wheels for newer Python versions, including Python 3.14.
+
+On Windows, some native extension files may be blocked by Windows application-control security policies. This project was successfully tested in Ubuntu 24.04 through WSL2.
 
 ## Run the Application
 
 ```bash
 python main.py
 ```
+
+**WSL2 users:** The application uses WSLg for graphical display. Make sure WSLg is available on your system.
 
 ## Controls
 
@@ -96,8 +108,6 @@ To add background music, place an MP3 file named `music.mp3` inside the same `as
 ## Technologies Used
 
 - **Python** — Main programming language.
-- **Pygame** — Window management and animation rendering.
+- **Pygame CE** — Window management and animation rendering.
 - **OpenCV** — Video processing.
 - **NumPy** — Image and numerical processing.
-
-Enjoy

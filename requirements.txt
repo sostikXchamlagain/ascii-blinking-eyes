@@ -1,3 +1,9 @@
-opencv-python>=4.8.0
-numpy>=1.24.0
-pygame>=2.5.0
+# Prebuilt wheel–compatible dependencies for Python 3.9–3.14 (including Windows)
+# On Python 3.14, original `pygame` has no cp314 wheels and fails to build from source
+# with ModuleNotFoundError: No module named 'setuptools._distutils.msvccompiler'.
+# `pygame-ce` is the maintained drop-in replacement providing the same `pygame` module.
+opencv-python>=4.13.0.90; python_version >= "3.14"
+opencv-python>=4.8.0; python_version < "3.14"
+numpy>=2.3.0; python_version >= "3.14"
+numpy>=1.24.0; python_version < "3.14"
+pygame-ce>=2.5.6
